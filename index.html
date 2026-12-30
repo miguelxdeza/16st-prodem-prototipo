@@ -1,0 +1,232 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>16ST-Prodem Arequipa 2027 (prototipo)</title>
+<meta name="description" content="Prototipo de la web del 16.º Seminario-Taller para Profesionales del Ecosistema Emprendedor de América Latina. Arequipa, 18 al 21 de mayo de 2027.">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#0e0e10">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%23c8102e'/%3E%3Cpath d='M5 24 16 8l11 16M10 24l6-9 6 9' fill='none' stroke='%23fff' stroke-width='2'/%3E%3C/svg%3E">
+<link rel="preload" href="fonts/oswald.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="css/estilos.css">
+<script>document.documentElement.classList.add('js')</script>
+</head>
+<body>
+<svg hidden xmlns="http://www.w3.org/2000/svg">
+  <symbol id="i-flecha" viewBox="0 0 24 24"><path d="M4 12h16M14 6l6 6-6 6"/></symbol>
+  <symbol id="i-cal" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4"/></symbol>
+  <symbol id="i-pin" viewBox="0 0 24 24"><path d="M12 21s7-6.3 7-11.5A7 7 0 0 0 5 9.500C5 14.7 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></symbol>
+  <symbol id="i-brote" viewBox="0 0 24 24"><path d="M12 21v-9M12 12c0-4 3-6 8-6 0 5-3 7-8 6zM12 15c0-3-2.5-5-7-5 0 4 2.5 6 7 5z"/></symbol>
+  <symbol id="i-manos" viewBox="0 0 24 24"><path d="m3 12 4-5 5 2 5-2 4 5-7 7c-1 1-3 1-4 0zM12 9l-3 4c1.5 1.5 3 1 4-.5l4 4"/></symbol>
+  <symbol id="i-moneda" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M15 9c-.5-1.2-1.6-1.8-3-1.8-1.7 0-3 .8-3 2.3 0 3.2 6 1.6 6 4.9 0 1.5-1.3 2.4-3 2.4-1.5 0-2.7-.7-3.2-2M12 5.500v13"/></symbol>
+  <symbol id="i-edificio" viewBox="0 0 24 24"><path d="M3 21h18M4 10h16L12 4zM6 10v8M10 10v8M14 10v8M18 10v8M4 18h16"/></symbol>
+  <symbol id="i-sol" viewBox="0 0 24 24"><path d="M3 18h18M6 18a6 6 0 0 1 12 0M12 5v3M4.5 9.500l2 2M19.5 9.500l-2 2"/></symbol>
+  <symbol id="i-micro" viewBox="0 0 24 24"><rect x="9" y="3" width="6" height="11" rx="3"/><path d="M5 11a7 7 0 0 0 14 0M12 18v3M8 21h8"/></symbol>
+  <symbol id="i-voces" viewBox="0 0 24 24"><path d="M4 4h11v8H9l-4 3v-3H4zM18 9h2v8h-1v3l-4-3h-5v-2"/></symbol>
+  <symbol id="i-red" viewBox="0 0 24 24"><circle cx="12" cy="5" r="2.5"/><circle cx="5" cy="18" r="2.5"/><circle cx="19" cy="18" r="2.5"/><path d="m11 7.3-5 8.400M13 7.300l5 8.400M7.5 18h9"/></symbol>
+  <symbol id="i-hotel" viewBox="0 0 24 24"><path d="M3 19V6M3 16h18v3M21 16v-3a3 3 0 0 0-3-3h-8v6"/><circle cx="6.5" cy="11.5" r="1.8"/></symbol>
+  <symbol id="i-lapiz" viewBox="0 0 24 24"><path d="m4 20 1-4L16 5l3 3L8 19zM14 7l3 3"/></symbol>
+  <symbol id="i-basura" viewBox="0 0 24 24"><path d="M4 7h16M9 7V4h6v3M6 7l1 14h10l1-14M10 11v6M14 11v6"/></symbol>
+  <symbol id="i-x" viewBox="0 0 24 24"><path d="M5 5l14 14M19 5 5 19"/></symbol>
+  <symbol id="i-ok" viewBox="0 0 24 24"><path d="m4 12 5 6L20 6"/></symbol>
+  <symbol id="i-enlace" viewBox="0 0 24 24"><path d="M10 14a4 4 0 0 0 6 .5l3-3a4 4 0 0 0-5.7-5.700l-1.3 1.300M14 10a4 4 0 0 0-6-.5l-3 3a4 4 0 0 0 5.7 5.700l1.3-1.3"/></symbol>
+  <symbol id="i-tarjeta" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 10h18M7 15h4"/></symbol>
+  <symbol id="i-escudo" viewBox="0 0 24 24"><path d="M12 3 5 6v5c0 5 3 8 7 10 4-2 7-5 7-10V6zM9 12l2 2 4-4"/></symbol>
+  <symbol id="i-ticket" viewBox="0 0 24 24"><path d="M3 7h18v3a2 2 0 0 0 0 4v3H3v-3a2 2 0 0 0 0-4zM14 7v2M14 11v2M14 15v2"/></symbol>
+  <symbol id="i-correo" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 7 9-7"/></symbol>
+</svg>
+
+<a class="salto" href="#contenido">Ir al contenido</a>
+<div class="progreso" aria-hidden="true"></div>
+
+<header class="barra" id="barra">
+  <a class="marca" href="#inicio" aria-label="16ST Prodem, inicio"><b><i>16</i>ST PRODEM</b><span>Arequipa, Perú 2027</span></a>
+  <nav id="menu" aria-label="Principal">
+    <a href="#seminario">Seminario</a><a href="#programa">Programa</a><a href="#speakers">Speakers</a><a href="#inscripcion">Inscripción</a><a href="#pagos">Pagos</a><a href="#sede">Sede</a><a href="#preguntas">Preguntas</a>
+  </nav>
+  <button class="btn chico" type="button" data-postular>Postular</button>
+  <button class="hamb" id="hamb" type="button" aria-label="Abrir menú" aria-expanded="false" aria-controls="menu"><span></span><span></span></button>
+</header>
+
+<main id="contenido">
+  <section class="hero" id="inicio">
+    <canvas id="terreno" aria-hidden="true"></canvas>
+    <div class="hero-t">
+      <h1 aria-label="16ST PRODEM"><span class="letras" aria-hidden="true"><i>1</i><i>6</i><b>S</b><b>T</b><em></em><b>P</b><b>R</b><b>O</b><b>D</b><b>E</b><b>M</b></span></h1>
+      <p class="lema">Tradición productiva y emprendimiento innovador: conexiones que <mark>transforman</mark></p>
+    </div>
+    <div class="hero-b">
+      <div class="hero-i">
+        <p class="datos"><span><svg><use href="#i-cal"/></svg>18 al 21 de mayo de 2027</span><span><svg><use href="#i-pin"/></svg>Arequipa, Perú, y en línea</span></p>
+        <p class="acc"><button class="btn" type="button" data-postular>Postular al seminario <svg><use href="#i-flecha"/></svg></button><a class="btn claro" href="#programa">Ver programa</a></p>
+      </div>
+      <div class="cuenta"><p id="cuenta-t">Las inscripciones abren en</p><div id="cuenta" role="timer" aria-live="off"></div></div>
+    </div>
+  </section>
+
+  <section class="manifiesto" id="seminario">
+    <p class="revela">Cuatro días para quienes impulsan el emprendimiento en América Latina. Perú vuelve a ser sede y, por primera vez, la comunidad se reúne en la Ciudad Blanca.</p>
+    <ul class="cifras">
+      <li><b data-n="16">16</b><span>ediciones del seminario-taller</span></li>
+      <li><b data-n="10">10</b><span>países han sido sede</span></li>
+      <li><b data-n="4">4</b><span>días de trabajo e intercambio</span></li>
+      <li><b data-n="97" data-s=" %">97 %</b><span>valoró la edición 2026 como muy buena o excelente</span></li>
+    </ul>
+  </section>
+
+  <section class="relato" id="relato" aria-label="El lema del seminario">
+    <div class="fijo">
+      <canvas id="hilo" aria-hidden="true"></canvas>
+      <div class="pasos">
+        <div class="paso activo"><h2>Tradición productiva</h2><p>Arequipa teje, talla y construye desde hace siglos. Todo empieza con un hilo.</p></div>
+        <div class="paso"><h2>Emprendimiento innovador</h2><p>Ese oficio se vuelve estructura: talento, instituciones y capital que sostienen nuevas empresas.</p></div>
+        <div class="paso"><h2>Conexiones que transforman</h2><p>Personas de toda la región se encuentran, comparten lo aprendido y arman una red que sigue activa después de mayo.</p></div>
+      </div>
+      <div class="hilo-av" aria-hidden="true"><i></i></div>
+    </div>
+  </section>
+
+  <section class="ejes">
+    <h2 class="v">Cuatro ejes para recorrer el ecosistema</h2>
+    <div class="acordeon" id="ejes"></div>
+  </section>
+
+  <section class="programa" id="programa">
+    <div class="prog-img"><img src="img/escenario.webp" alt="Ilustración de un auditorio con una pantalla que muestra el volcán Misti y una red de hilos rojos" loading="lazy" width="1600" height="900"></div>
+    <div class="prog-c">
+      <h2 class="v">Así se vive cada jornada</h2>
+      <div class="dias" role="tablist" aria-label="Días del seminario" id="dias"></div>
+      <div id="jornada" role="tabpanel" aria-live="polite"></div>
+      <p class="nota">Estructura según el pack informativo. El eje asignado a cada día es de ejemplo hasta que se publique la agenda.</p>
+    </div>
+  </section>
+
+  <section class="speakers" id="speakers">
+    <div class="cab"><h2 class="v">Voces que mueven ecosistemas</h2>
+      <button class="btn claro" type="button" id="abrir-panel"><svg><use href="#i-lapiz"/></svg>Probar el panel de edición</button></div>
+    <div class="tarjetas" id="tarjetas"></div>
+  </section>
+
+  <section class="mapa">
+    <div><h2 class="v">Catorce países ya tejieron esta red</h2>
+      <p class="v">Son los países representados en la edición 2026, en Santo Domingo. En 2027, todos los hilos llegan a Arequipa.</p>
+      <div class="paises" id="paises" aria-label="Países representados en 2026"></div></div>
+    <canvas id="mapa" role="img" aria-label="Mapa de América Latina con líneas que conectan catorce países con Arequipa"></canvas>
+  </section>
+
+  <section class="inscripcion" id="inscripcion">
+    <h2 class="v">Tu lugar en Arequipa</h2>
+    <div class="tarifas">
+      <div class="controles">
+        <fieldset><legend>Programa</legend><div class="sel" data-g="prog"><button type="button" data-v="st" aria-pressed="true">16ST-Prodem</button><button type="button" data-v="deei" aria-pressed="false">Certificado DEEI 7.0</button></div></fieldset>
+        <fieldset><legend>Modalidad</legend><div class="sel" data-g="modo"><button type="button" data-v="presencial" aria-pressed="true">Presencial</button><button type="button" data-v="virtual" aria-pressed="false">Virtual</button></div></fieldset>
+        <fieldset><legend>Tarifa</legend><div class="sel" data-g="tar"><button type="button" data-v="temprana" aria-pressed="true">Temprana</button><button type="button" data-v="regular" aria-pressed="false">Regular</button><button type="button" data-v="especial" aria-pressed="false">Especial</button></div></fieldset>
+      </div>
+      <div class="precio">
+        <p id="p-tit">16ST-Prodem presencial</p>
+        <p class="monto"><span>USD</span><b id="p-monto">510</b></p>
+        <p id="p-nota" aria-live="polite"></p>
+        <button class="btn" type="button" data-postular>Postular con esta opción <svg><use href="#i-flecha"/></svg></button>
+      </div>
+    </div>
+    <div class="linea" id="linea">
+      <div class="linea-b"><i></i></div>
+      <ol>
+        <li><b>18 de enero</b><span>Abre la inscripción temprana</span></li>
+        <li><b>12 de marzo</b><span>Último día de tarifa temprana</span></li>
+        <li><b>29 de marzo</b><span>Cierra concurso y workshops</span></li>
+        <li><b>23 de abril</b><span>Cierra la inscripción regular</span></li>
+        <li><b>18 de mayo</b><span>Empieza el seminario</span></li>
+      </ol>
+    </div>
+  </section>
+
+  <section class="pagos" id="pagos">
+    <div class="cab"><h2 class="v">Así se genera cada pago</h2><p class="v">Nadie paga antes de ser aceptado. Mira el recorrido completo desde los dos lados: la organización y el participante.</p></div>
+    <div class="pg">
+      <div class="pg-ruta" id="pg-ruta" role="group" aria-label="Pasos del pago"></div>
+      <div class="pg-barra"><div id="pg-txt" aria-live="polite"></div><div class="pg-bt"><button class="btn claro chico" type="button" id="pg-auto">Pausar</button><button class="btn chico" type="button" id="pg-sig">Siguiente <svg><use href="#i-flecha"/></svg></button></div></div>
+      <div class="pg-doble">
+        <div class="pg-org">
+          <header><h3>Panel de la organización</h3><button type="button" class="enlace" id="pg-csv">Descargar para Excel</button></header>
+          <div class="pg-kpi"><p><span>Recaudado</span><b id="pg-rec"></b></p><p><span>Pagos</span><b id="pg-num"></b></p></div>
+          <ul id="pg-lista"></ul>
+          <div id="pg-det"></div>
+        </div>
+        <svg class="pg-pulso" id="pg-pulso" viewBox="0 0 200 400" preserveAspectRatio="none" aria-hidden="true"><path class="b" d="M0 120 C 90 60, 110 320, 200 240"/><path class="f" pathLength="100" d="M0 120 C 90 60, 110 320, 200 240"/><path class="b" d="M0 250 C 90 330, 110 90, 200 150"/></svg>
+        <div class="pg-tel"><div class="pg-cam"></div><div id="pg-tel" aria-live="polite"></div></div>
+      </div>
+      <p class="nota">Nombres y montos recaudados de ejemplo. La comisión es referencial y la fija el contrato con la pasarela. El abono va a la cuenta que defina la organización.</p>
+    </div>
+  </section>
+
+  <section class="protagonista">
+    <img src="img/telar.webp" alt="Ilustración de un telar andino cuyos hilos rojos se convierten en una red luminosa" loading="lazy" width="1600" height="1067">
+    <div class="prota-c">
+      <h2 class="v">Sé protagonista</h2>
+      <p class="v">Si ya te inscribiste, presenta tu propuesta hasta el 29 de marzo.</p>
+      <div class="dos">
+        <article class="v"><h3>Concurso</h3><p>Elige una categoría: experiencia aleccionadora, propuesta innovadora o investigación reciente.</p><button type="button" class="btn claro chico" data-propuesta="Concurso">Enviar propuesta</button></article>
+        <article class="v"><h3>Workshops</h3><p>Propón un taller presencial o virtual para compartir lo aprendido en tu ecosistema.</p><button type="button" class="btn claro chico" data-propuesta="Workshop">Proponer taller</button></article>
+        <article class="v"><h3>Certificado BID-Prodem DEEI 7.0</h3><p>El seminario más al menos ocho encuentros virtuales semanales y un trabajo grupal integrador.</p></article>
+      </div>
+    </div>
+  </section>
+
+  <section class="sede" id="sede">
+    <div class="sede-img"><img src="img/arequipa.webp" alt="Ilustración nocturna de la plaza de Arequipa con el volcán Misti al fondo" loading="lazy" width="1600" height="900"></div>
+    <div class="sede-c">
+      <h2 class="v">La Ciudad Blanca te espera</h2>
+      <div class="dos">
+        <article class="v"><svg><use href="#i-pin"/></svg><h3>Universidad Católica de Santa María</h3><p>Sede presencial del seminario, del 18 al 21 de mayo.</p><a href="https://www.google.com/maps/search/?api=1&query=Universidad+Cat%C3%B3lica+de+Santa+Mar%C3%ADa+Arequipa" target="_blank" rel="noopener">Cómo llegar <svg><use href="#i-flecha"/></svg></a></article>
+        <article class="v"><svg><use href="#i-hotel"/></svg><h3>El Cabildo Hotel, Selva Alegre</h3><p>Zona residencial tranquila, a 15 o 20 minutos en auto de la UCSM según el tránsito. Tarifa preferencial en gestión.</p><a href="https://cabildohotel.com" target="_blank" rel="noopener">Visitar el hotel <svg><use href="#i-flecha"/></svg></a></article>
+      </div>
+    </div>
+  </section>
+
+  <section class="certi">
+    <div class="certi-t"><h2 class="v">Tu certificado, sesión a sesión</h2>
+      <p class="v">Se entrega con el 75 % de asistencia, presencial o virtual. Mueve el control para ver cómo avanzarías.</p>
+      <label for="asis">Asistencia: <output id="asis-o" for="asis">50 %</output></label>
+      <input type="range" id="asis" min="0" max="100" step="5" value="50">
+      <p id="asis-m" aria-live="polite"></p></div>
+    <div class="diploma" id="diploma"><svg viewBox="0 0 420 300" aria-hidden="true"><g id="dip-hilos"></g><g id="dip-sello"><circle cx="340" cy="222" r="34"/><path d="m326 222 10 11 19-22"/></g></svg><div><b>16ST PRODEM</b><span>Certificado de asistencia</span><strong>Tu nombre aquí</strong><small>Arequipa, 18 al 21 de mayo de 2027</small></div></div>
+  </section>
+
+  <section class="preguntas" id="preguntas"><h2 class="v">Preguntas frecuentes</h2><div id="faq"></div></section>
+
+  <section class="final">
+    <h2>Conecta con quienes están <mark>transformando</mark> la región</h2>
+    <button class="btn grande" type="button" data-postular>Postular al 16ST-Prodem <svg><use href="#i-flecha"/></svg></button>
+  </section>
+</main>
+
+<footer>
+  <div><b class="pie-m"><i>16</i>ST PRODEM</b><p>Organizan Prodem (Universidad Nacional de General Sarmiento) y la Universidad Católica de Santa María.</p></div>
+  <div><p><svg><use href="#i-correo"/></svg><a href="mailto:comunicacion.prodem@campus.ungs.edu.ar">comunicacion.prodem@campus.ungs.edu.ar</a></p>
+  <p>Prototipo de propuesta diseñado por Miguel Deza. No es el sitio oficial y no recibe postulaciones ni pagos. Las imágenes son ilustraciones generadas con IA.</p></div>
+</footer>
+<p class="sello-p">Prototipo</p>
+
+<dialog id="d-post" aria-labelledby="post-t"><button class="cerrar" type="button" aria-label="Cerrar"><svg><use href="#i-x"/></svg></button><div id="post"></div></dialog>
+
+<aside class="panel" id="panel" aria-label="Panel de speakers" inert>
+  <header><div><h2>Panel de edición</h2><p>Los cambios se ven al instante en la web.</p></div><button class="cerrar" type="button" id="cerrar-panel" aria-label="Cerrar panel"><svg><use href="#i-x"/></svg></button></header>
+  <div class="sel pes" id="pes"><button type="button" data-t="sp" aria-pressed="true">Speakers</button><button type="button" data-t="ag" aria-pressed="false">Agenda</button></div>
+  <form id="f-ag" hidden autocomplete="off"><label>Día<select id="ag-d"><option value="0">Martes 18</option><option value="1">Miércoles 19</option><option value="2">Jueves 20</option><option value="3">Viernes 21</option></select></label><label>Tema del día<input id="ag-t" required maxlength="80"></label><label>Primera sesión<input id="ag-0" required maxlength="60"></label><label>Segunda sesión<input id="ag-1" required maxlength="60"></label><label>Tercera sesión<input id="ag-2" required maxlength="60"></label><label>Cuarta sesión<input id="ag-3" required maxlength="60"></label><button class="btn">Publicar agenda</button><button class="enlace" type="button" id="ag-r">Restablecer la agenda</button></form>
+  <form id="f-sp" autocomplete="off">
+    <label>Nombre<input id="sp-n" required maxlength="48" placeholder="Nombre y apellido"></label>
+    <label>Cargo o institución<input id="sp-r" required maxlength="90" placeholder="Universidad, fondo, empresa"></label>
+    <div class="fila"><label>País<input id="sp-p" required maxlength="30" placeholder="País"></label>
+    <label>Estado<select id="sp-e"><option>Confirmado</option><option>Por confirmar</option></select></label></div>
+    <div class="fila"><button class="btn" id="sp-ok">Agregar speaker</button><button class="btn claro" type="button" id="sp-no" hidden>Cancelar</button></div>
+  </form>
+  <ul id="lista-sp"></ul>
+  <button class="enlace" type="button" id="sp-reset">Restablecer la lista original</button>
+</aside>
+<div class="aviso" id="aviso" role="status"></div>
+
+<script src="js/datos.js"></script><script src="js/mapa.js"></script><script src="js/terreno.js"></script><script src="js/lienzos.js"></script><script src="js/app.js"></script><script src="js/pagos.js"></script>
+</body>
+</html>
