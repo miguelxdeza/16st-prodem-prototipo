@@ -7,10 +7,10 @@
   const P = lista[0], M = monto(P), com = M * .04, igv = com * .18;
   let paso = -1, medio = 'tarjeta', auto = !quieto, reloj = 0, visto = false;
   const pasos = [
-    ['ok', 'Aceptación', 'El Comité aprueba y el sistema calcula el arancel según programa, modalidad y tarifa.'],
+    ['ok', 'Aceptación', 'El Comité aprueba y el sistema calcula el arancel según programa, modalidad, tarifa y moneda.'],
     ['enlace', 'Enlace único', 'Se crea un enlace personal con monto fijo y vencimiento de 10 días hábiles.'],
     ['correo', 'Correo', 'La persona recibe el enlace. Si no paga, le llegan recordatorios automáticos.'],
-    ['tarjeta', 'Pago', 'Elige tarjeta o transferencia. Los datos de la tarjeta los ve solo la pasarela.'],
+    ['tarjeta', 'Pago', 'Elige tarjeta, transferencia o, si paga en soles, billetera digital. Los datos de la tarjeta los ve solo la pasarela.'],
     ['escudo', 'Verificación', 'El banco autoriza y la pasarela avisa a la web con una notificación firmada.'],
     ['ticket', 'Confirmación', 'La vacante queda reservada, sale el comprobante y el panel se actualiza solo.']
   ];

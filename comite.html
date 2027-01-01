@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Panel de la organización, 16ST Prodem (demostración)</title>
+<meta name="robots" content="noindex">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%23c8102e'/%3E%3Cpath d='M5 24 16 8l11 16' fill='none' stroke='%23fff' stroke-width='2'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="css/comite.css">
+</head>
+<body>
+<aside>
+  <a class="marca" href="index.html"><b><i>16</i>ST PRODEM</b><span>Volver a la web</span></a>
+  <nav id="nav" aria-label="Secciones del panel"></nav>
+  <label class="rol">Ver como<select id="rol"><option value="admin">Administración</option><option value="comite">Comité de Selección</option><option value="finanzas">Finanzas</option><option value="puerta">Acreditación</option></select></label>
+  <p class="rol-txt" id="rol-txt"></p>
+</aside>
+<main>
+  <p class="demo">Demostración con personas, pagos y cupos de ejemplo. Fecha simulada: <span id="hoy">25 de enero de 2027</span>. <button type="button" id="reinicia">Reiniciar</button></p>
+  <header class="cab"><h1 id="tit"></h1><button type="button" class="btn claro" id="csv">Descargar para Excel</button></header>
+  <div id="vista"></div>
+</main>
+<dialog id="ficha" aria-labelledby="f-nom"></dialog>
+<div id="aviso" role="status"></div>
+<script src="js/datos.js"></script><script src="js/qr.js"></script><script src="js/comite.js"></script>
+</body>
+</html>

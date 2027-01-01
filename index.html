@@ -45,6 +45,7 @@
   <nav id="menu" aria-label="Principal">
     <a href="#seminario">Seminario</a><a href="#programa">Programa</a><a href="#speakers">Speakers</a><a href="#inscripcion">Inscripción</a><a href="#pagos">Pagos</a><a href="#sede">Sede</a><a href="#preguntas">Preguntas</a>
   </nav>
+  <div class="idiomas" role="group" aria-label="Idioma, língua, language"><button type="button" data-l="es" lang="es" aria-label="Español">ES</button><button type="button" data-l="pt" lang="pt" aria-label="Português">PT</button><button type="button" data-l="en" lang="en" aria-label="English">EN</button></div>
   <button class="btn chico" type="button" data-postular>Postular</button>
   <button class="hamb" id="hamb" type="button" aria-label="Abrir menú" aria-expanded="false" aria-controls="menu"><span></span><span></span></button>
 </header>
@@ -149,7 +150,7 @@
       <div class="pg-barra"><div id="pg-txt" aria-live="polite"></div><div class="pg-bt"><button class="btn claro chico" type="button" id="pg-auto">Pausar</button><button class="btn chico" type="button" id="pg-sig">Siguiente <svg><use href="#i-flecha"/></svg></button></div></div>
       <div class="pg-doble">
         <div class="pg-org">
-          <header><h3>Panel de la organización</h3><button type="button" class="enlace" id="pg-csv">Descargar para Excel</button></header>
+          <header><h3>Panel de la organización</h3><a class="enlace" href="comite.html">Abrir el panel completo</a><button type="button" class="enlace" id="pg-csv">Descargar para Excel</button></header>
           <div class="pg-kpi"><p><span>Recaudado</span><b id="pg-rec"></b></p><p><span>Pagos</span><b id="pg-num"></b></p></div>
           <ul id="pg-lista"></ul>
           <div id="pg-det"></div>
@@ -227,6 +228,6 @@
 </aside>
 <div class="aviso" id="aviso" role="status"></div>
 
-<script src="js/datos.js"></script><script src="js/mapa.js"></script><script src="js/terreno.js"></script><script src="js/lienzos.js"></script><script src="js/app.js"></script><script src="js/pagos.js"></script>
+<script src="js/datos.js"></script><script src="js/mapa.js"></script><script src="js/terreno.js"></script><script src="js/lienzos.js"></script><script src="js/app.js"></script><script src="js/pagos.js"></script><script src="js/idioma.js"></script>
 </body>
 </html>
